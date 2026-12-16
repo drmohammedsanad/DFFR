@@ -1,6 +1,6 @@
 # Degree bias on both sides of friend recommendation
 
-Code for the paper "Degree bias on both sides of friend recommendation" (under review).
+Code for the paper "Degree fairness in friend recommendation for receivers and candidates" (under review).
 
 The scripts build the Last.fm and Yelp friendship graphs, run eight friend recommenders and a degree re-ranking over ten seeds, and measure receiver- and candidate-side degree gaps and the effect of repeated acceptance.
 
